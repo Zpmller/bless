@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no, email=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#ffe6ec">
+  <meta property="og:title" content="送你一颗小心心 💗">
+  <meta property="og:description" content="点开收下这份温柔的祝福，轻触屏幕或长按蓄力，把好运和比心送给你。">
+  <meta property="og:type" content="website">
+  <title>送你一颗小心心 · 祝福贺卡</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23f06584' d='M32 56C14 42 6 32.5 6 21.5 6 13.5 12.2 8 19.8 8c5.2 0 9.6 2.8 12.2 7.1C34.6 10.8 39 8 44.2 8 51.8 8 58 13.5 58 21.5 58 32.5 50 42 32 56z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg-1: #fff6f4;
+      --bg-2: #ffe5ea;
+      --bg-3: #f9d6e4;
+      --ink: #4c2b38;
+      --ink-soft: rgba(76, 43, 56, 0.72);
+      --ink-muted: rgba(76, 43, 56, 0.48);
+      --accent: #ef5d82;
+      --accent-2: #ff8ea8;
+      --accent-deep: #c93d64;
+      --glass: rgba(255, 255, 255, 0.62);
+      --glass-strong: rgba(255, 252, 251, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.78);
+      --shadow-soft: 0 18px 46px rgba(214, 96, 129, 0.18);
+      --shadow-btn: 0 12px 26px rgba(239, 93, 130, 0.34);
+      --orb-1: rgba(255, 166, 189, 0.46);
+      --orb-2: rgba(255, 214, 188, 0.48);
+      --orb-3: rgba(226, 184, 245, 0.34);
+      --paper: #fffdfb;
+      --paper-line: rgba(239, 93, 130, 0.11);
+      --heart-a: #ff4f7e;
+      --heart-b: #ff99ac;
+      --heart-c: #ffd0dc;
+      --spark: #fff6ea;
+      --ring-track: rgba(239, 93, 130, 0.16);
+    }
+
+    body[data-theme="sunset"] {
+      --bg-1: #fff9f0;
+      --bg-2: #ffebd6;
+      --bg-3: #ffd4bd;
+      --ink: #513325;
+      --ink-soft: rgba(81, 51, 37, 0.74);
+      --ink-muted: rgba(81, 51, 37, 0.5);
+      --accent: #ec6d4b;
+      --accent-2: #ffa07a;
+      --accent-deep: #c74b2b;
+      --glass: rgba(255, 255, 255, 0.62);
+      --glass-strong: rgba(255, 252, 248, 0.9);
+      --glass-border: rgba(255, 255, 255, 0.8);
+      --shadow-soft: 0 18px 46px rgba(212, 108, 72, 0.18);
+      --shadow-btn: 0 12px 26px rgba(236, 109, 75, 0.34);
+      --orb-1: rgba(255, 196, 140, 0.52);
+      --orb-2: rgba(255, 158, 138, 0.38);
+      --orb-3: rgba(255, 232, 178, 0.48);
+      --paper: #fffdf9;
+      --paper-line: rgba(236, 109, 75, 0.11);
+      --heart-a: #eb5d46;
+      --heart-b: #ff9b70;
+      --heart-c: #ffe0b5;
+      --spark: #fffaf0;
+      --ring-track: rgba(236, 109, 75, 0.18);
+    }
+
+    body[data-theme="night"] {
+      --bg-1: #18132d;
+      --bg-2: #2b1d47;
+      --bg-3: #45285a;
+      --ink: #fff4f8;
+      --ink-soft: rgba(255, 244, 248, 0.78);
+      --ink-muted: rgba(255, 244, 248, 0.52);
+      --accent: #ff77a3;
+      --accent-2: #ffcf8f;
+      --accent-deep: #ff568e;
+      --glass: rgba(255, 255, 255, 0.1);
+      --glass-strong: rgba(34, 22, 56, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.18);
+      --shadow-soft: 0 20px 52px rgba(9, 4, 22, 0.42);
+      --shadow-btn: 0 12px 28px rgba(255, 119, 163, 0.36);
+      --orb-1: rgba(255, 119, 163, 0.24);
+      --orb-2: rgba(255, 207, 143, 0.2);
+      --orb-3: rgba(148, 126, 255, 0.22);
+      --paper: #261b40;
+      --paper-line: rgba(255, 207, 143, 0.12);
+      --heart-a: #ff6b9d;
+      --heart-b: #ffa4c2;
+      --heart-c: #ffe2ad;
+      --spark: #fff6d9;
+      --ring-track: rgba(255, 207, 143, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+      -webkit-text-size-adjust: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      color: var(--ink);
+      background: radial-gradient(circle at 18% 12%, var(--bg-1) 0%, var(--bg-2) 52%, var(--bg-3) 100%);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    body {
+      position: fixed;
+      inset: 0;
+      transition: background 0.6s ease, color 0.4s ease;
+    }
+
+    /* 背景柔和光斑 */
+    .ambient-bg {
+      position: fixed;
+      inset: -12%;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(52px);
+      will-change: transform;
+      animation: floatOrb 14s ease-in-out infinite alternate;
+      transition: background 0.6s ease;
+    }
+
+    .orb-1 {
+      width: 58vw;
+      height: 58vw;
+      max-width: 360px;
+      max-height: 360px;
+      top: 2%;
+      left: -6%;
+      background: var(--orb-1);
+    }
+
+    .orb-2 {
+      width: 64vw;
+      height: 64vw;
+      max-width: 390px;
+      max-height: 390px;
+      bottom: 4%;
+      right: -8%;
+      background: var(--orb-2);
+      animation-duration: 18s;
+      animation-delay: -5s;
+    }
+
+    .orb-3 {
+      width: 46vw;
+      height: 46vw;
+      max-width: 280px;
+      max-height: 280px;
+      top: 42%;
+      left: 28%;
+      background: var(--orb-3);
+      animation-duration: 21s;
+      animation-delay: -9s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(26px, -22px, 0) scale(1.08); }
+      100% { transform: translate3d(-20px, 24px, 0) scale(0.95); }
+    }
+
+    /* 全屏粒子画布 */
+    #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      touch-action: none;
+    }
+
+    /* 主容器 */
+    .app {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: calc(14px + env(safe-area-inset-top)) 20px calc(20px + env(safe-area-inset-bottom));
+      pointer-events: none;
+    }
+
+    /* 顶部栏 */
+    .top-bar {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      pointer-events: auto;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: var(--ink-soft);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+      max-width: 62%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.65; }
+    }
+
+    .tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+
+    .icon-btn:active {
+      transform: scale(0.9);
+    }
+
+    .icon-btn.playing svg {
+      animation: spinSlow 6s linear infinite;
+    }
+
+    .icon-btn.playing {
+      color: var(--accent);
+      border-color: var(--accent-2);
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* 头部祝福文字 */
+    .hero-copy {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+      margin-top: 8px;
+      pointer-events: none;
+    }
+
+    .to-line {
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .title {
+      margin: 0;
+      font-size: clamp(23px, 6.2vw, 30px);
+      line-height: 1.38;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-shadow: 0 2px 18px rgba(255, 255, 255, 0.3);
+    }
+
+    body[data-theme="night"] .title {
+      text-shadow: 0 2px 22px rgba(255, 119, 163, 0.28);
+    }
+
+    .subtitle {
+      margin: 8px auto 0;
+      max-width: 320px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink-soft);
+      min-height: 22px;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .subtitle.switching {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+
+    /* 中央爱心交互舞台 */
+    .stage-spacer {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .charge-ring {
+      position: relative;
+      width: 214px;
+      height: 214px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transform: scale(0.92);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .charge-ring.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .charge-ring svg {
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+    }
+
+    .charge-track {
+      fill: none;
+      stroke: var(--ring-track);
+      stroke-width: 4;
+    }
+
+    .charge-progress {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 4.5;
+      stroke-linecap: round;
+      stroke-dasharray: 597;
+      stroke-dashoffset: 597;
+      filter: drop-shadow(0 0 8px rgba(239, 93, 130, 0.5));
+    }
+
+    .hint-pill {
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: opacity 0.3s ease;
+    }
+
+    /* 底部操作区 */
+    .dock {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      pointer-events: auto;
+    }
+
+    .meta-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+      transition: transform 0.18s ease, box-shadow 0.2s ease;
+    }
+
+    .pill-btn:active {
+      transform: scale(0.95);
+    }
+
+    .counter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ink-soft);
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .counter-num {
+      color: var(--accent);
+      font-weight: 700;
+      display: inline-block;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .counter-num.bump {
+      transform: scale(1.38);
+    }
+
+    .main-cta {
+      position: relative;
+      width: 100%;
+      max-width: 310px;
+      height: 54px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: var(--shadow-btn);
+      touch-action: none;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+    }
+
+    .main-cta:active,
+    .main-cta.holding {
+      transform: scale(0.95);
+      box-shadow: 0 8px 18px rgba(239, 93, 130, 0.28);
+    }
+
+    .main-cta svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+      animation: miniBeat 1.5s ease-in-out infinite;
+    }
+
+    @keyframes miniBeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.22); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.14); }
+      70% { transform: scale(1); }
+    }
+
+    .foot-note {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* 飘字祝福 */
+    .float-words {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+      overflow: hidden;
+    }
+
+    .float-word {
+      position: fixed;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-deep);
+      background: rgba(255, 255, 255, 0.78);
+      padding: 4px 11px;
+      border-radius: 999px;
+      box-shadow: 0 6px 16px rgba(239, 93, 130, 0.16);
+      white-space: nowrap;
+      transform: translate(-50%, -50%);
+      animation: floatWordUp 1.55s cubic-bezier(0.2, 0.85, 0.32, 1) forwards;
+      will-change: transform, opacity;
+    }
+
+    body[data-theme="night"] .float-word {
+      color: #fff2f6;
+      background: rgba(255, 119, 163, 0.28);
+      border: 1px solid rgba(255, 207, 143, 0.32);
+    }
+
+    @keyframes floatWordUp {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -35%) scale(0.76);
+      }
+      18% {
+        opacity: 1;
+        transform: translate(-50%, -70%) scale(1.04);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -155%) scale(0.96);
+      }
+    }
+
+    /* 弹窗遮罩 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      background: rgba(40, 20, 32, 0.38);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* 信笺弹窗 */
+    .letter-card {
+      position: relative;
+      width: 100%;
+      max-width: 370px;
+      max-height: 82vh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 26px;
+      padding: 34px 26px 26px;
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0px,
+          transparent 31px,
+          var(--paper-line) 31px,
+          var(--paper-line) 32px
+        ),
+        var(--paper);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 26px 64px rgba(40, 14, 28, 0.24);
+      transform: translateY(20px) scale(0.94);
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .modal-backdrop.open .letter-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-deep) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(239, 93, 130, 0.36);
+    }
+
+    .letter-head {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 42px 16px 0;
+      letter-spacing: 0.04em;
+    }
+
+    .letter-body {
+      font-size: 15.5px;
+      line-height: 2.06;
+      color: var(--ink);
+      min-height: 128px;
+      white-space: pre-wrap;
+      letter-spacing: 0.02em;
+    }
+
+    .letter-sign {
+      margin-top: 18px;
+      text-align: right;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+
+    .letter-actions {
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      flex: 1;
+      height: 44px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-btn);
+      transition: transform 0.16s ease;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.96);
+    }
+
+    .btn-ghost {
+      height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      color: var(--ink-soft);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.16s ease;
+    }
+
+    body[data-theme="night"] .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ink);
+    }
+
+    .btn-ghost:active {
+      transform: scale(0.96);
+    }
+
+    /* 定制祝福弹窗 */
+    .sheet-card {
+      width: 100%;
+      max-width: 390px;
+      max-height: 86vh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 26px;
+      padding: 24px 22px 22px;
+      background: var(--glass-strong);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 24px 60px rgba(24, 10, 22, 0.25);
+      transform: translateY(20px) scale(0.95);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-backdrop.open .sheet-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .sheet-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .sheet-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .close-x {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(128, 128, 128, 0.14);
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .field {
+      margin-bottom: 13px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      border: 1px solid rgba(180, 140, 155, 0.3);
+      background: rgba(255, 255, 255, 0.72);
+      color: #3d242e;
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      user-select: text;
+      -webkit-user-select: text;
+      transition: border-color 0.2s ease;
+    }
+
+    body[data-theme="night"] .field input,
+    body[data-theme="night"] .field textarea {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff4f8;
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .field textarea {
+      resize: none;
+      height: 88px;
+      line-height: 1.55;
+    }
+
+    .theme-pills {
+      display: flex;
+      gap: 8px;
+    }
+
+    .theme-chip {
+      flex: 1;
+      padding: 8px 6px;
+      border-radius: 12px;
+      border: 1px solid rgba(180, 140, 155, 0.3);
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .theme-chip.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+      background: rgba(239, 93, 130, 0.08);
+    }
+
+    .swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .sheet-tip {
+      margin-top: 12px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      background: rgba(128, 128, 128, 0.08);
+      padding: 9px 11px;
+      border-radius: 12px;
+    }
+
+    /* 轻量 Toast */
+    .toast {
+      position: fixed;
+      top: calc(66px + env(safe-area-inset-top));
+      left: 50%;
+      transform: translateX(-50%) translateY(-10px);
+      z-index: 50;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: rgba(46, 26, 36, 0.86);
+      color: #fff;
+      font-size: 13px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-height: 640px) {
+      .hero-copy { margin-top: 2px; }
+      .title { font-size: 21px; }
+      .subtitle { font-size: 12.5px; margin-top: 4px; }
+      .charge-ring { width: 176px; height: 176px; }
+      .main-cta { height: 48px; font-size: 15px; }
+      .hint-pill { display: none; }
+    }
+  </style>
+</head>
+<body data-theme="blush">
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <canvas id="fx-canvas" aria-label="互动比心画布"></canvas>
+  <div class="float-words" id="float-words" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="top-bar">
+      <div class="badge" id="from-badge">
+        <span class="badge-dot"></span>
+        <span id="badge-text">一份温柔的小心意</span>
+      </div>
+      <div class="tools">
+        <button class="icon-btn" id="music-btn" type="button" title="轻音乐开关" aria-label="轻音乐开关">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+        </button>
+        <button class="icon-btn" id="theme-btn" type="button" title="切换氛围主题" aria-label="切换氛围主题">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" id="edit-btn" type="button" title="定制我的祝福" aria-label="定制我的祝福">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero-copy">
+      <div class="to-line" id="to-line">TO · 特别的你</div>
+      <h1 class="title" id="hero-title">愿你每一天<br>都被温柔与好运包围</h1>
+      <p class="subtitle" id="hero-subtitle">平安喜乐，万事顺遂，眼底总有星光</p>
+    </section>
+
+    <div class="stage-spacer" aria-hidden="true">
+      <div class="charge-ring" id="charge-ring">
+        <svg viewBox="0 0 214 214">
+          <circle class="charge-track" cx="107" cy="107" r="95"></circle>
+          <circle class="charge-progress" id="charge-progress" cx="107" cy="107" r="95"></circle>
+        </svg>
+      </div>
+      <div class="hint-pill" id="hint-pill">轻触屏幕比心 · 长按蓄力送烟花</div>
+    </div>
+
+    <footer class="dock">
+      <div class="meta-row">
+        <button class="pill-btn" id="letter-btn" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          拆开祝福信
+        </button>
+        <div class="counter-pill" aria-live="polite">
+          <span>已比心</span>
+          <span class="counter-num" id="heart-count">0</span>
+          <span>次</span>
+        </div>
+      </div>
+
+      <button class="main-cta" id="send-heart-btn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span id="cta-label">送你一颗小心心</span>
+      </button>
+
+      <div class="foot-note">长按按钮或屏幕蓄力，会有满屏惊喜</div>
+    </footer>
+  </main>
+
+  <!-- 祝福信笺弹窗 -->
+  <div class="modal-backdrop" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-head">
+    <div class="letter-card">
+      <div class="wax-seal" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+      <h2 class="letter-head" id="letter-head">亲爱的你：</h2>
+      <div class="letter-body" id="letter-body"></div>
+      <div class="letter-sign" id="letter-sign"></div>
+      <div class="letter-actions">
+        <button class="btn-ghost" id="shuffle-msg-btn" type="button">换一句</button>
+        <button class="btn-primary" id="accept-btn" type="button">收下心意并回比心</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 定制与分享弹窗 -->
+  <div class="modal-backdrop" id="edit-modal" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+    <div class="sheet-card">
+      <div class="sheet-title-row">
+        <h2 class="sheet-title" id="edit-title">定制专属祝福</h2>
+        <button class="close-x" id="close-edit-btn" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="field">
+        <label for="input-to">送给谁</label>
+        <input id="input-to" type="text" maxlength="16" placeholder="例如：宝贝 / 最好的朋友 / 妈妈">
+      </div>
+      <div class="field">
+        <label for="input-from">落款（来自谁）</label>
+        <input id="input-from" type="text" maxlength="16" placeholder="例如：永远支持你的我">
+      </div>
+      <div class="field">
+        <label for="input-msg">想说的话（留空则使用默认暖心文案）</label>
+        <textarea id="input-msg" maxlength="220" placeholder="写下一句真心的祝福吧…"></textarea>
+      </div>
+      <div class="field">
+        <label>氛围主题</label>
+        <div class="theme-pills" id="theme-pills">
+          <button type="button" class="theme-chip active" data-pick="blush">
+            <span class="swatch" style="background:linear-gradient(135deg,#ff8ea8,#ffd6e0)"></span>暖霞
+          </button>
+          <button type="button" class="theme-chip" data-pick="sunset">
+            <span class="swatch" style="background:linear-gradient(135deg,#ff9b70,#ffe0b5)"></span>晚橘
+          </button>
+          <button type="button" class="theme-chip" data-pick="night">
+            <span class="swatch" style="background:linear-gradient(135deg,#2c1e4a,#ff77a3)"></span>星夜
+          </button>
+        </div>
+      </div>
+      <div class="letter-actions">
+        <button class="btn-ghost" id="apply-btn" type="button">立即预览</button>
+        <button class="btn-primary" id="copy-link-btn" type="button">复制专属链接</button>
+      </div>
+      <div class="sheet-tip" id="share-tip">
+        提示：把本页部署成 HTTPS 链接后，用上方「复制专属链接」发到微信，对方点开就是写给 TA 的专属祝福页面。
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ================= 默认祝福库 ================= */
+      const SHORT_BLESSINGS = [
+        '平安喜乐，万事顺遂',
+        '好运正一路向你奔来',
+        '今天也要记得好好吃饭、好好开心',
+        '所求皆如愿，所行皆坦途',
+        '愿你眼中有光，心里有糖',
+        '所有的小确幸都会与你不期而遇',
+        '累了就歇一歇，你已经很棒啦',
+        '岁岁常欢愉，年年皆胜意'
+      ];
+
+      const FLOAT_PHRASES = [
+        '比心 ♥',
+        '平安喜乐',
+        '好运 +1',
+        '永远开心',
+        '万事顺遂',
+        '心想事成',
+        '被爱包围',
+        '一切都会变好',
+        '超棒的你',
+        '温柔相待',
+        '光芒万丈',
+        '喜乐安康'
+      ];
+
+      const LETTERS = [
+        '愿你走过的每一步都算数，吹过的晚风都温柔。\n哪怕偶尔遇到阴天，也别忘了抬头看看——云层后面一直有为你留着的光。\n往后的日子，愿你常开心、少烦忧，健康顺遂，有人懂你的言外之意，也宠你的偶尔孩子气。',
+        '把这一整屏幕的小心心，打包送给正在看这行字的你。\n希望你不必事事迁就，不必处处勉强，可以按自己喜欢的方式好好生活。\n愿好运像今天的微光一样悄悄落在你肩上，好事一件接着一件来。',
+        '生活也许偶尔匆忙，但还是想郑重地跟你说一句：谢谢你一直在闪闪发光。\n愿你吃得好、睡得香、笑声常伴，心里有热爱的方向，身边有安心的依靠。\n不管现在是晴天还是小雨，都要记得给自己一个大大的拥抱。',
+        '送你三份小小的好运：\n第一份，愿你身体健康、心情舒畅；\n第二份，愿你努力都有回响，付出都被看见；\n第三份，愿你所遇皆温柔，所念皆可期。\n今天也要比心满满呀！',
+        '世界这么大，能遇见你真的是一件很幸运的事。\n希望未来的每一天，都有新鲜的小惊喜在前面等你。\n不必焦虑明天，不必纠结昨天，此刻被祝福包围的你，就已经很好很好啦。'
+      ];
+
+      const THEMES = ['blush', 'sunset', 'night'];
+      const THEME_META_COLOR = {
+        blush: '#ffe5ea',
+        sunset: '#ffebd6',
+        night: '#18132d'
+      };
+
+      /* ================= 状态与 URL 参数读取 ================= */
+      const params = new URLSearchParams(window.location.search);
+      const safeParam = (k, maxLen) => {
+        const v = params.get(k);
+        return v ? v.trim().slice(0, maxLen) : '';
+      };
+
+      const state = {
+        to: safeParam('to', 16),
+        from: safeParam('from', 16),
+        customMsg: safeParam('msg', 220),
+        theme: THEMES.includes(params.get('t')) ? params.get('t') : 'blush',
+        letterIndex: 0,
+        subtitleIndex: 0,
+        heartCount: 0,
+        typingTimer: null,
+        holding: false,
+        holdStart: 0,
+        holdProgress: 0,
+        holdFired: false,
+        holdSource: null,
+        lastDragSpark: 0
+      };
+
+      /* ================= DOM 引用 ================= */
+      const body = document.body;
+      const canvas = document.getElementById('fx-canvas');
+      const ctx = canvas.getContext('2d');
+      const floatLayer = document.getElementById('float-words');
+      const badgeText = document.getElementById('badge-text');
+      const toLine = document.getElementById('to-line');
+      const heroSubtitle = document.getElementById('hero-subtitle');
+      const heartCountEl = document.getElementById('heart-count');
+      const chargeRing = document.getElementById('charge-ring');
+      const chargeProgress = document.getElementById('charge-progress');
+      const hintPill = document.getElementById('hint-pill');
+      const sendHeartBtn = document.getElementById('send-heart-btn');
+      const letterBtn = document.getElementById('letter-btn');
+      const musicBtn = document.getElementById('music-btn');
+      const themeBtn = document.getElementById('theme-btn');
+      const editBtn = document.getElementById('edit-btn');
+      const letterModal = document.getElementById('letter-modal');
+      const letterHead = document.getElementById('letter-head');
+      const letterBody = document.getElementById('letter-body');
+      const letterSign = document.getElementById('letter-sign');
+      const shuffleMsgBtn = document.getElementById('shuffle-msg-btn');
+      const acceptBtn = document.getElementById('accept-btn');
+      const editModal = document.getElementById('edit-modal');
+      const closeEditBtn = document.getElementById('close-edit-btn');
+      const inputTo = document.getElementById('input-to');
+      const inputFrom = document.getElementById('input-from');
+      const inputMsg = document.getElementById('input-msg');
+      const themePills = document.getElementById('theme-pills');
+      const applyBtn = document.getElementById('apply-btn');
+      const copyLinkBtn = document.getElementById('copy-link-btn');
+      const shareTip = document.getElementById('share-tip');
+      const toastEl = document.getElementById('toast');
+
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+      /* ================= 辅助函数 ================= */
+      let toastTimer = null;
+      function showToast(text) {
+        toastEl.textContent = text;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+      }
+
+      function vibrate(pattern) {
+        try {
+          if (navigator.vibrate) navigator.vibrate(pattern);
+        } catch (e) {}
+      }
+
+      function getPalette() {
+        const cs = getComputedStyle(body);
+        return {
+          a: cs.getPropertyValue('--heart-a').trim() || '#ff4f7e',
+          b: cs.getPropertyValue('--heart-b').trim() || '#ff99ac',
+          c: cs.getPropertyValue('--heart-c').trim() || '#ffd0dc',
+          spark: cs.getPropertyValue('--spark').trim() || '#fff6ea',
+          accent: cs.getPropertyValue('--accent').trim() || '#ef5d82'
+        };
+      }
+
+      function applyTheme(t) {
+        state.theme = THEMES.includes(t) ? t : 'blush';
+        body.setAttribute('data-theme', state.theme);
+        if (themeMeta) themeMeta.setAttribute('content', THEME_META_COLOR[state.theme]);
+        palette = getPalette();
+        themePills.querySelectorAll('.theme-chip').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.pick === state.theme);
+        });
+      }
+
+      function renderTexts() {
+        const recipient = state.to || '特别的你';
+        toLine.textContent = 'TO · ' + recipient;
+        badgeText.textContent = state.from ? ('来自 ' + state.from + ' 的心意') : '一份温柔的小心意';
+        document.title = state.to ? ('送给' + state.to + '的小心心 · 祝福') : '送你一颗小心心 · 祝福贺卡';
+        letterHead.textContent = state.to ? ('亲爱的' + state.to + '：') : '亲爱的你：';
+      }
+
+      function bumpCounter(delta) {
+        state.heartCount += delta;
+        heartCountEl.textContent = String(state.heartCount);
+        heartCountEl.classList.remove('bump');
+        void heartCountEl.offsetWidth;
+        heartCountEl.classList.add('bump');
+        setTimeout(() => heartCountEl.classList.remove('bump'), 220);
+      }
+
+      function nextSubtitle() {
+        state.subtitleIndex = (state.subtitleIndex + 1) % SHORT_BLESSINGS.length;
+        heroSubtitle.classList.add('switching');
+        setTimeout(() => {
+          heroSubtitle.textContent = SHORT_BLESSINGS[state.subtitleIndex];
+          heroSubtitle.classList.remove('switching');
+        }, 200);
+      }
+
+      function spawnFloatWord(x, y, text) {
+        const el = document.createElement('div');
+        el.className = 'float-word';
+        el.textContent = text || FLOAT_PHRASES[Math.floor(Math.random() * FLOAT_PHRASES.length)];
+        const clampedX = Math.max(66, Math.min(window.innerWidth - 66, x));
+        const clampedY = Math.max(82, Math.min(window.innerHeight - 108, y));
+        el.style.left = clampedX + 'px';
+        el.style.top = clampedY + 'px';
+        floatLayer.appendChild(el);
+        setTimeout(() => el.remove(), 1600);
+      }
+
+      function formatToday() {
+        const d = new Date();
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return y + '.' + m + '.' + day;
+      }
+
+      /* ================= Web Audio API 轻音乐八音盒 ================= */
+      const audio = {
+        ctx: null,
+        playing: false,
+        timer: null,
+        step: 0
+      };
+
+      // 温柔大调八音盒音符（Hz），null 表示休止符
+      const MELODY = [
+        523.25, 659.25, 783.99, 659.25, 880.00, 783.99, 659.25, null,
+        587.33, 659.25, 783.99, 587.33, 523.25, 392.00, null, null,
+        440.00, 523.25, 659.25, 523.25, 698.46, 659.25, 587.33, null,
+        523.25, 587.33, 659.25, 587.33, 523.25, null, null, null
+      ];
+      const BASS = [
+        261.63, null, null, null, 220.00, null, null, null,
+        196.00, null, null, null, 261.63, null, null, null,
+        174.61, null, null, null, 220.00, null, null, null,
+        196.00, null, null, null, 261.63, null, null, null
+      ];
+
+      function ensureAudio() {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return false;
+        if (!audio.ctx) audio.ctx = new AudioCtx();
+        if (audio.ctx.state === 'suspended') {
+          audio.ctx.resume().catch(() => {});
+        }
+        return true;
+      }
+
+      function playBell(freq, duration, volume, type) {
+        if (!audio.ctx || !freq) return;
+        const now = audio.ctx.currentTime;
+        const osc = audio.ctx.createOscillator();
+        const gain = audio.ctx.createGain();
+        osc.type = type || 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(volume, now + 0.018);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+        osc.connect(gain);
+        gain.connect(audio.ctx.destination);
+        osc.start(now);
+        osc.stop(now + duration + 0.03);
+      }
+
+      function playChimePop() {
+        if (!audio.playing || !audio.ctx) return;
+        const notes = [659.25, 783.99, 880.00, 1046.50];
+        playBell(notes[Math.floor(Math.random() * notes.length)], 0.5, 0.045, 'triangle');
+      }
+
+      function toggleMusic() {
+        if (!ensureAudio()) {
+          showToast('当前环境不支持播放音效');
+          return;
+        }
+        if (audio.playing) {
+          audio.playing = false;
+          clearInterval(audio.timer);
+          audio.timer = null;
+          musicBtn.classList.remove('playing');
+          showToast('已暂停轻音乐');
+        } else {
+          audio.playing = true;
+          musicBtn.classList.add('playing');
+          showToast('已开启八音盒旋律');
+          const tick = () => {
+            if (!audio.playing) return;
+            const i = audio.step % MELODY.length;
+            const m = MELODY[i];
+            const b = BASS[i];
+            if (m) playBell(m, 0.95, 0.042, 'sine');
+            if (m) playBell(m * 2, 0.45, 0.01, 'triangle');
+            if (b) playBell(b, 1.4, 0.025, 'sine');
+            audio.step++;
+          };
+          tick();
+          audio.timer = setInterval(tick, 440);
+        }
+      }
+
+      /* ================= Canvas 粒子爱心与烟花系统 ================= */
+      let W = window.innerWidth;
+      let H = window.innerHeight;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let centerX = W / 2;
+      let centerY = H * 0.5;
+      let heartScale = 9;
+      let palette = getPalette();
+
+      const coreParticles = [];
+      const floatHearts = [];
+      const burstParticles = [];
+      const ripples = [];
+      const stars = [];
+
+      function heartPoint(t) {
+        const s = Math.sin(t);
+        const x = 16 * s * s * s;
+        const y = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+        return { x, y };
+      }
+
+      function drawHeartShape(c, x, y, size, rotation, alpha, color) {
+        c.save();
+        c.translate(x, y);
+        c.rotate(rotation);
+        c.globalAlpha = Math.max(0, Math.min(1, alpha));
+        c.fillStyle = color;
+        c.beginPath();
+        const s = size;
+        c.moveTo(0, -s * 0.25);
+        c.bezierCurveTo(s * 0.5, -s * 0.95, s * 1.15, -s * 0.15, 0, s * 0.85);
+        c.bezierCurveTo(-s * 1.15, -s * 0.15, -s * 0.5, -s * 0.95, 0, -s * 0.25);
+        c.closePath();
+        c.fill();
+        c.restore();
+      }
+
+      function resize() {
+        W = window.innerWidth;
+        H = window.innerHeight;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.round(W * dpr);
+        canvas.height = Math.round(H * dpr);
+        canvas.style.width = W + 'px';
+        canvas.style.height = H + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        centerX = W / 2;
+        centerY = H < 660 ? H * 0.49 : H * 0.5;
+        heartScale = Math.min(W / 44, H / 86, 10.6);
+        heartScale = Math.max(heartScale, 5.4);
+      }
+
+      function initSceneParticles() {
+        coreParticles.length = 0;
+        const count = 230;
+        for (let i = 0; i < count; i++) {
+          const isOutline = i < 150;
+          const t = isOutline
+            ? (i / 150) * Math.PI * 2 + (Math.random() - 0.5) * 0.08
+            : Math.random() * Math.PI * 2;
+          const fillFactor = isOutline
+            ? 0.92 + Math.random() * 0.13
+            : Math.pow(Math.random(), 0.55) * 0.9;
+          const base = heartPoint(t);
+          coreParticles.push({
+            bx: base.x * fillFactor,
+            by: base.y * fillFactor,
+            r: isOutline ? (1.4 + Math.random() * 2.1) : (1.1 + Math.random() * 1.8),
+            phase: Math.random() * Math.PI * 2,
+            drift: 0.6 + Math.random() * 1.5,
+            tone: i % 3
+          });
+        }
+
+        stars.length = 0;
+        for (let i = 0; i < 65; i++) {
+          stars.push({
+            x: Math.random(),
+            y: Math.random(),
+            r: 0.6 + Math.random() * 1.6,
+            phase: Math.random() * Math.PI * 2,
+            speed: 0.8 + Math.random() * 1.8
+          });
+        }
+
+        floatHearts.length = 0;
+        for (let i = 0; i < 18; i++) {
+          floatHearts.push(makeAmbientHeart(true));
+        }
+      }
+
+      function makeAmbientHeart(randomY) {
+        return {
+          x: Math.random() * W,
+          y: randomY ? Math.random() * H : H + 20 + Math.random() * 40,
+          size: 5 + Math.random() * 8,
+          vy: 0.35 + Math.random() * 0.6,
+          vx: (Math.random() - 0.5) * 0.35,
+          sway: Math.random() * Math.PI * 2,
+          alpha: 0.16 + Math.random() * 0.28,
+          rot: (Math.random() - 0.5) * 0.45,
+          tone: Math.floor(Math.random() * 3)
+        };
+      }
+
+      function spawnBurst(x, y, count, power) {
+        const colors = [palette.a, palette.b, palette.c, palette.spark];
+        ripples.push({ x, y, r: 8, maxR: 70 + power * 36, alpha: 0.65 });
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = (1.6 + Math.random() * 4.6) * power;
+          const isHeart = Math.random() < 0.72;
+          burstParticles.push({
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - (1.2 * power),
+            size: isHeart ? (5 + Math.random() * 8) : (1.8 + Math.random() * 2.8),
+            rot: (Math.random() - 0.5) * 0.9,
+            vr: (Math.random() - 0.5) * 0.08,
+            life: 1,
+            decay: 0.012 + Math.random() * 0.014,
+            gravity: isHeart ? 0.085 : 0.06,
+            isHeart,
+            color: colors[Math.floor(Math.random() * colors.length)]
+          });
+        }
+      }
+
+      function spawnHeartRain(count) {
+        const colors = [palette.a, palette.b, palette.c, palette.spark];
+        for (let i = 0; i < count; i++) {
+          burstParticles.push({
+            x: Math.random() * W,
+            y: -20 - Math.random() * 140,
+            vx: (Math.random() - 0.5) * 1.4,
+            vy: 2.2 + Math.random() * 3.0,
+            size: 6 + Math.random() * 10,
+            rot: (Math.random() - 0.5) * 0.8,
+            vr: (Math.random() - 0.5) * 0.05,
+            life: 1,
+            decay: 0.0045 + Math.random() * 0.003,
+            gravity: 0.02,
+            isHeart: true,
+            color: colors[Math.floor(Math.random() * colors.length)]
+          });
+        }
+      }
+
+      function triggerGrandFirework(openLetterAfter) {
+        vibrate([30, 40, 60]);
+        playChimePop();
+        spawnBurst(centerX, centerY, 46, 1.45);
+        setTimeout(() => spawnBurst(centerX - W * 0.24, centerY - H * 0.12, 24, 1.1), 160);
+        setTimeout(() => spawnBurst(centerX + W * 0.24, centerY - H * 0.1, 24, 1.1), 300);
+        spawnHeartRain(28);
+        spawnFloatWord(centerX, centerY - heartScale * 14, '满屏的心意都送给你 ♥');
+        bumpCounter(5);
+        nextSubtitle();
+        if (openLetterAfter) {
+          setTimeout(() => {
+            if (!letterModal.classList.contains('open') && !editModal.classList.contains('open')) {
+              openLetter();
+            }
+          }, 680);
+        }
+      }
+
+      function heartbeatCurve(sec, fast) {
+        const period = fast ? 0.52 : 1.38;
+        const p = (sec % period) / period;
+        const b1 = Math.exp(-Math.pow((p - 0.12) / 0.055, 2));
+        const b2 = 0.65 * Math.exp(-Math.pow((p - 0.28) / 0.07, 2));
+        return b1 + b2;
+      }
+
+      const RING_CIRCUMFERENCE = 597;
+      let startTime = performance.now();
+
+      function frame(now) {
+        const t = (now - startTime) / 1000;
+        ctx.clearRect(0, 0, W, H);
+
+        // 长按蓄力计算
+        if (state.holding && !state.holdFired) {
+          const elapsed = now - state.holdStart;
+          if (elapsed > 170) {
+            state.holdProgress = Math.min(1, (elapsed - 170) / 760);
+            chargeRing.classList.add('active');
+            chargeProgress.style.strokeDashoffset = String(RING_CIRCUMFERENCE * (1 - state.holdProgress));
+            if (state.holdProgress >= 1) {
+              state.holdFired = true;
+              endHold(false);
+              triggerGrandFirework(true);
+            }
+          }
+        }
+
+        // 夜空主题星点
+        if (state.theme === 'night') {
+          for (let i = 0; i < stars.length; i++) {
+            const s = stars[i];
+            const a = 0.22 + 0.65 * (0.5 + 0.5 * Math.sin(t * s.speed + s.phase));
+            ctx.globalAlpha = a;
+            ctx.fillStyle = '#fff5df';
+            ctx.beginPath();
+            ctx.arc(s.x * W, s.y * H, s.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+        }
+
+        // 漂浮背景小爱心
+        const toneColors = [palette.a, palette.b, palette.c];
+        for (let i = 0; i < floatHearts.length; i++) {
+          const h = floatHearts[i];
+          h.y -= h.vy;
+          h.x += h.vx + Math.sin(t * 1.1 + h.sway) * 0.25;
+          if (h.y < -30) {
+            floatHearts[i] = makeAmbientHeart(false);
+            continue;
+          }
+          drawHeartShape(ctx, h.x, h.y, h.size, h.rot, h.alpha, toneColors[h.tone]);
+        }
+
+        // 中央光晕
+        const beat = heartbeatCurve(t, state.holding && state.holdProgress > 0.05);
+        const holdShrink = state.holding ? (1 - state.holdProgress * 0.22) : 1;
+        const holdJitter = state.holding && state.holdProgress > 0.05
+          ? (Math.sin(t * 52) * state.holdProgress * 2.6)
+          : 0;
+        const pulseScale = heartScale * (1 + beat * 0.14) * holdShrink;
+        const haloR = pulseScale * (17 + state.holdProgress * 5);
+
+        const grad = ctx.createRadialGradient(centerX, centerY, haloR * 0.08, centerX, centerY, haloR);
+        grad.addColorStop(0, state.theme === 'night' ? 'rgba(255, 119, 163, 0.36)' : 'rgba(255, 128, 162, 0.34)');
+        grad.addColorStop(0.55, state.theme === 'night' ? 'rgba(255, 207, 143, 0.1)' : 'rgba(255, 185, 204, 0.12)');
+        grad.addColorStop(1, 'rgba(255, 185, 204, 0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, haloR, 0, Math.PI * 2);
+        ctx.fill();
+
+        // 中央粒子爱心
+        for (let i = 0; i < coreParticles.length; i++) {
+          const p = coreParticles[i];
+          const wobX = Math.sin(t * p.drift + p.phase) * (1.2 + state.holdProgress * 2.5);
+          const wobY = Math.cos(t * p.drift * 0.9 + p.phase) * (1.2 + state.holdProgress * 2.5);
+          const px = centerX + p.bx * pulseScale + wobX + holdJitter;
+          const py = centerY + p.by * pulseScale + wobY;
+          const alpha = 0.56 + 0.4 * (0.5 + 0.5 * Math.sin(t * 2.2 + p.phase));
+          ctx.globalAlpha = Math.min(1, alpha + beat * 0.18);
+          ctx.fillStyle = toneColors[p.tone];
+          ctx.beginPath();
+          ctx.arc(px, py, p.r * (1 + beat * 0.22), 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+
+        // 扩散涟漪
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const r = ripples[i];
+          r.r += (r.maxR - r.r) * 0.085 + 1.2;
+          r.alpha -= 0.022;
+          if (r.alpha <= 0.01) {
+            ripples.splice(i, 1);
+            continue;
+          }
+          ctx.globalAlpha = r.alpha;
+          ctx.strokeStyle = palette.b;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        ctx.globalAlpha = 1;
+
+        // 爆发小爱心与星屑
+        for (let i = burstParticles.length - 1; i >= 0; i--) {
+          const p = burstParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.985;
+          p.rot += p.vr;
+          p.life -= p.decay;
+          if (p.life <= 0) {
+            burstParticles.splice(i, 1);
+            continue;
+          }
+          if (p.isHeart) {
+            drawHeartShape(ctx, p.x, p.y, p.size * (0.65 + 0.35 * p.life), p.rot, p.life, p.color);
+          } else {
+            ctx.globalAlpha = p.life;
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+        ctx.globalAlpha = 1;
+
+        requestAnimationFrame(frame);
+      }
+
+      /* ================= 交互事件 ================= */
+      function startHold(source) {
+        state.holding = true;
+        state.holdStart = performance.now();
+        state.holdProgress = 0;
+        state.holdFired = false;
+        state.holdSource = source;
+        if (source === 'btn') sendHeartBtn.classList.add('holding');
+      }
+
+      function endHold(triggerTapIfShort) {
+        const hadProg = state.holdProgress;
+        const fired = state.holdFired;
+        state.holding = false;
+        state.holdProgress = 0;
+        chargeRing.classList.remove('active');
+        chargeProgress.style.strokeDashoffset = String(RING_CIRCUMFERENCE);
+        sendHeartBtn.classList.remove('holding');
+
+        if (!fired && hadProg > 0.25) {
+          triggerGrandFirework(false);
+          return;
+        }
+        if (!fired && triggerTapIfShort) {
+          triggerTapIfShort();
+        }
+      }
+
+      function quickHeartAt(x, y, withWord) {
+        spawnBurst(x, y, 13, 0.95);
+        bumpCounter(1);
+        vibrate(14);
+        playChimePop();
+        if (withWord) spawnFloatWord(x, y - 14);
+        if (hintPill.style.opacity !== '0') {
+          hintPill.style.opacity = '0';
+          setTimeout(() => { hintPill.style.display = 'none'; }, 350);
+        }
+      }
+
+      // 画布交互（支持 Pointer Events；使用 window 监听松手避免滑出按钮后卡住蓄力）
+      let canvasDownPos = null;
+      canvas.addEventListener('pointerdown', (e) => {
+        canvasDownPos = { x: e.clientX, y: e.clientY };
+        startHold('canvas');
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!state.holding) return;
+        const now = performance.now();
+        if (now - state.lastDragSpark > 75) {
+          state.lastDragSpark = now;
+          spawnBurst(e.clientX, e.clientY, 3, 0.45);
+        }
+      });
+
+      // 主按钮：短按比心 + 换副标题；长按蓄力蓄满后烟花 + 打开信笺
+      sendHeartBtn.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        startHold('btn');
+      });
+      sendHeartBtn.addEventListener('contextmenu', (e) => e.preventDefault());
+
+      window.addEventListener('pointerup', (e) => {
+        if (!state.holding) return;
+        const src = state.holdSource;
+        const p = canvasDownPos || { x: e.clientX, y: e.clientY };
+        canvasDownPos = null;
+        if (src === 'btn') {
+          endHold(() => {
+            quickHeartAt(centerX, centerY, true);
+            nextSubtitle();
+          });
+        } else {
+          endHold(() => quickHeartAt(p.x, p.y, true));
+        }
+      });
+      window.addEventListener('pointercancel', () => {
+        if (!state.holding) return;
+        canvasDownPos = null;
+        endHold(null);
+      });
+
+      // 阻止整个页面的系统长按菜单
+      document.addEventListener('contextmenu', (e) => {
+        if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+          e.preventDefault();
+        }
+      });
+
+      /* ================= 信笺弹窗 ================= */
+      function typeText(text) {
+        clearInterval(state.typingTimer);
+        letterBody.textContent = '';
+        let i = 0;
+        state.typingTimer = setInterval(() => {
+          letterBody.textContent += text.charAt(i);
+          i++;
+          if (i >= text.length) {
+            clearInterval(state.typingTimer);
+            state.typingTimer = null;
+          }
+        }, 36);
+      }
+
+      function renderLetter() {
+        const text = state.customMsg || LETTERS[state.letterIndex % LETTERS.length];
+        shuffleMsgBtn.style.display = state.customMsg ? 'none' : 'inline-flex';
+        letterSign.innerHTML = (state.from ? ('—— ' + escapeHtml(state.from) + '<br>') : '—— 祝你一切安好<br>') + formatToday();
+        typeText(text);
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, (c) => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[c]));
+      }
+
+      function openLetter() {
+        letterModal.classList.add('open');
+        renderLetter();
+      }
+
+      function closeLetter() {
+        letterModal.classList.remove('open');
+        clearInterval(state.typingTimer);
+      }
+
+      letterBtn.addEventListener('click', openLetter);
+      shuffleMsgBtn.addEventListener('click', () => {
+        state.letterIndex = (state.letterIndex + 1) % LETTERS.length;
+        renderLetter();
+      });
+      acceptBtn.addEventListener('click', () => {
+        closeLetter();
+        spawnHeartRain(36);
+        spawnBurst(centerX, centerY, 32, 1.25);
+        spawnFloatWord(centerX, centerY - heartScale * 12, '收到你的回比心啦 ♥');
+        bumpCounter(3);
+        vibrate([20, 30, 20]);
+        playChimePop();
+      });
+      letterModal.addEventListener('click', (e) => {
+        if (e.target === letterModal) closeLetter();
+      });
+
+      /* ================= 主题与音乐 ================= */
+      musicBtn.addEventListener('click', toggleMusic);
+      themeBtn.addEventListener('click', () => {
+        const next = THEMES[(THEMES.indexOf(state.theme) + 1) % THEMES.length];
+        applyTheme(next);
+        const nameMap = { blush: '暖霞粉', sunset: '晚橘金', night: '星夜蓝' };
+        showToast('已切换到「' + nameMap[next] + '」主题');
+      });
+
+      /* ================= 定制祝福弹窗 ================= */
+      let pickedTheme = state.theme;
+      function openEdit() {
+        inputTo.value = state.to;
+        inputFrom.value = state.from;
+        inputMsg.value = state.customMsg;
+        pickedTheme = state.theme;
+        themePills.querySelectorAll('.theme-chip').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.pick === pickedTheme);
+        });
+        if (window.location.protocol === 'file:') {
+          shareTip.textContent = '当前是本地文件打开模式：可先「立即预览」看效果；若想在微信里直接点开分享，请把本文件托管为 HTTPS 网页后再复制链接。';
+        }
+        editModal.classList.add('open');
+      }
+
+      function closeEdit() {
+        editModal.classList.remove('open');
+      }
+
+      editBtn.addEventListener('click', openEdit);
+      closeEditBtn.addEventListener('click', closeEdit);
+      editModal.addEventListener('click', (e) => {
+        if (e.target === editModal) closeEdit();
+      });
+
+      themePills.addEventListener('click', (e) => {
+        const btn = e.target.closest('.theme-chip');
+        if (!btn) return;
+        pickedTheme = btn.dataset.pick;
+        themePills.querySelectorAll('.theme-chip').forEach(b => {
+          b.classList.toggle('active', b === btn);
+        });
+      });
+
+      function applyFormValues() {
+        state.to = inputTo.value.trim().slice(0, 16);
+        state.from = inputFrom.value.trim().slice(0, 16);
+        state.customMsg = inputMsg.value.trim().slice(0, 220);
+        applyTheme(pickedTheme);
+        renderTexts();
+      }
+
+      function buildShareUrl() {
+        const q = new URLSearchParams();
+        if (state.to) q.set('to', state.to);
+        if (state.from) q.set('from', state.from);
+        if (state.customMsg) q.set('msg', state.customMsg);
+        if (state.theme !== 'blush') q.set('t', state.theme);
+        const base = window.location.href.split('?')[0].split('#')[0];
+        const qs = q.toString();
+        return qs ? (base + '?' + qs) : base;
+      }
+
+      function copyTextSafe(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).then(() => true).catch(() => fallbackCopy(text));
+        }
+        return Promise.resolve(fallbackCopy(text));
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        ta.remove();
+        return ok;
+      }
+
+      applyBtn.addEventListener('click', () => {
+        applyFormValues();
+        closeEdit();
+        spawnBurst(centerX, centerY, 24, 1.15);
+        showToast('已应用你的专属祝福');
+      });
+
+      copyLinkBtn.addEventListener('click', () => {
+        applyFormValues();
+        const url = buildShareUrl();
+        try {
+          if (window.history && window.history.replaceState && window.location.protocol !== 'file:') {
+            window.history.replaceState(null, '', url);
+          }
+        } catch (e) {}
+        copyTextSafe(url).then((ok) => {
+          closeEdit();
+          showToast(ok ? '专属链接已复制，快发给 TA 吧' : '复制失败，请手动复制地址栏链接');
+        });
+      });
+
+      /* ================= 初始化 ================= */
+      window.addEventListener('resize', resize);
+      resize();
+      applyTheme(state.theme);
+      renderTexts();
+      initSceneParticles();
+      requestAnimationFrame(frame);
+
+      // 开场轻轻绽放一簇心意
+      setTimeout(() => {
+        spawnBurst(centerX, centerY, 18, 0.9);
+      }, 420);
+    })();
+  </script>
+</body>
+</html>
